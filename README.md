@@ -109,8 +109,8 @@ A skin-contact sensor typically reads differently from core body temperature. Co
 
 ## Demo
 
-_Demo video and project photos will be added here._
-
+[_Demo video and project photos will be added here._
+](https://youtu.be/VnljZ26TkT4?si=D5mID2lvdnEeYX9B)
 ## Team
 
 Developed by **Ammar Yasser, Macarius Emad, and Yamen Samer** — STEM Egypt (6th of October), 2023–2024.
