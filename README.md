@@ -1,3 +1,4 @@
+
 # Xcelero Care
 
 <p align="center">
@@ -5,14 +6,29 @@
 </p>
 
 <p align="center">
-  <img alt="Compile sketches" src="https://github.com/Ammar-Y206/IBS-Monitoring-System/actions/workflows/compile.yml/badge.svg" />
+  <img alt="Compile firmware" src="https://github.com/Ammar-Y206/IBS-Monitoring-System/actions/workflows/compile.yml/badge.svg" />
+  <img alt="Language: C++" src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" />
+  <img alt="Platform: ESP32" src="https://img.shields.io/badge/Platform-ESP32-E7352C?style=flat&logo=espressif&logoColor=white" />
+  <img alt="Framework: Arduino" src="https://img.shields.io/badge/Framework-Arduino-00979D?style=flat&logo=arduino&logoColor=white" />
+  <img alt="Domain: IoT" src="https://img.shields.io/badge/Domain-IoT-1E88E5?style=flat" />
+  <img alt="Cloud: ThingSpeak" src="https://img.shields.io/badge/Cloud-ThingSpeak-2E7D32?style=flat" />
+  <img alt="Alerts: WhatsApp" src="https://img.shields.io/badge/Alerts-WhatsApp%20(CallMeBot)-25D366?style=flat&logo=whatsapp&logoColor=white" />
 </p>
 
-Xcelero Care is an educational wearable prototype that measures heart rate using a MAX30102 sensor and skin temperature using a DS18B20. Readings are sent to ThingSpeak, and the device can send WhatsApp notifications through CallMeBot when configured thresholds are reached.
+Xcelero Care is an educational IoT wearable prototype written in C++ that measures heart rate using a MAX30102 sensor and skin temperature using a DS18B20. Readings are streamed to ThingSpeak, and the device triggers WhatsApp notifications through CallMeBot when configured thresholds are reached.
 
 Originally developed as a stress-monitoring concept related to IBS flare-ups.
 
 > **Disclaimer:** This is an educational prototype, not a medical device. It is not intended to diagnose, treat, or monitor any medical condition.
+
+## Tech Stack
+
+- **Microcontroller:** ESP32 (DevKit / NodeMCU-32S)
+- **Language & Framework:** C++ / Arduino Framework
+- **Sensors & Protocols:** MAX30102 (I²C), DS18B20 (1-Wire)
+- **IoT Cloud & Logging:** ThingSpeak
+- **Notifications:** WhatsApp via CallMeBot REST API
+- **CI/CD:** GitHub Actions (automated firmware compilation)
 
 ## Features
 
@@ -98,23 +114,24 @@ A skin-contact sensor typically reads differently from core body temperature. Co
 └── .github/
     └── workflows/
         └── compile.yml
+
 ```
 
 ## Limitations
 
-- Finger-based PPG readings are sensitive to movement and sensor pressure.
-- The current firmware does not calculate SpO₂.
-- Skin temperature is not core body temperature and requires calibration.
-- WhatsApp delivery depends on a third-party CallMeBot service.
+* Finger-based PPG readings are sensitive to movement and sensor pressure.
+* The current firmware does not calculate SpO₂.
+* Skin temperature is not core body temperature and requires calibration.
+* WhatsApp delivery depends on a third-party CallMeBot service.
 
 ## Demo
 
-[_Demo video and project photos will be added here._
-](https://youtu.be/VnljZ26TkT4?si=D5mID2lvdnEeYX9B)
+* **Video Demonstration:** [Watch on YouTube](https://youtu.be/VnljZ26TkT4?si=D5mID2lvdnEeYX9B)
+
 ## Team
 
 Developed by **Ammar Yasser, Macarius Emad, and Yamen Samer** — STEM Egypt (6th of October), 2023–2024.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](https://www.google.com/search?q=LICENSE).
